@@ -1,0 +1,17 @@
+[*.awk]
+indent_style = tab
+
+[*.common]
+indent_style = tab
+
+[*.init]
+indent_style = tab
+
+[*.sh]
+indent_style = tab
+
+[Makefile]
+indent_style = tab
+
+[sysupgrade]
+indent_style = tab
